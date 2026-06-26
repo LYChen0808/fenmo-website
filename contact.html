@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>联系我们 · 粉墨登场</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="nav-header" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-zh">粉墨登场</span>
+      <span class="logo-en">FENMO STAGE</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于我们</a>
+      <a href="services.html">产品服务</a>
+      <a href="contact.html" class="active">联系我们</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">首页</a>
+  <a href="about.html">关于我们</a>
+  <a href="services.html">产品服务</a>
+  <a href="contact.html">联系我们</a>
+</div>
+
+<!-- 页面标题 -->
+<section class="page-hero">
+  <div class="page-hero-bg">
+    <div class="ink-blob blob1"></div>
+    <div class="ink-blob blob2"></div>
+  </div>
+  <div class="container">
+    <span class="section-tag">CONTACT US</span>
+    <h1>联系我们</h1>
+    <p>无论什么问题，我们都乐于倾听</p>
+  </div>
+</section>
+
+<!-- 联系方式 -->
+<section class="contact-section">
+  <div class="container contact-grid">
+
+    <!-- 联系信息 -->
+    <div class="contact-info">
+      <span class="section-tag">联系方式</span>
+      <h2>随时欢迎<br/>与我们沟通</h2>
+      <div class="divider-line"></div>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>邮箱</h4>
+            <p>hello@fenmo.com</p>
+            <p>business@fenmo.com（商务）</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>电话</h4>
+            <p>400-888-8888</p>
+            <p>工作日 09:00 - 18:00</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>地址</h4>
+            <p>上海市黄浦区外滩中心</p>
+            <p>中山东一路33号</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>微信公众号</h4>
+            <p>粉墨登场官方</p>
+            <p>@fenmo_official</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 装饰 -->
+      <div class="contact-art">
+        <div class="ca-block cb1"></div>
+        <div class="ca-block cb2"></div>
+        <div class="ca-block cb3"></div>
+      </div>
+    </div>
+
+    <!-- 联系表单 -->
+    <div class="contact-form-wrap">
+      <div class="form-card">
+        <h3>发送消息</h3>
+        <p class="form-sub">填写表单，我们将在24小时内回复</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>姓名 <span class="required">*</span></label>
+              <input type="text" placeholder="你的名字" required />
+            </div>
+            <div class="form-group">
+              <label>联系方式 <span class="required">*</span></label>
+              <input type="text" placeholder="手机号或邮箱" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>咨询类型</label>
+            <select>
+              <option value="">请选择</option>
+              <option>产品咨询</option>
+              <option>商务合作</option>
+              <option>媒体联系</option>
+              <option>加入我们</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>主题 <span class="required">*</span></label>
+            <input type="text" placeholder="请简要描述你的问题" required />
+          </div>
+          <div class="form-group">
+            <label>详细内容</label>
+            <textarea rows="5" placeholder="请详细描述你的需求或问题..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block submit-btn">
+            <span class="btn-text">发送消息</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h4>消息已发送！</h4>
+          <p>感谢你的留言，我们将在24小时内与你联系。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 办公地点 -->
+<section class="offices-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">办公地点</span>
+      <h2>我们在这里</h2>
+      <div class="divider-line"></div>
+    </div>
+    <div class="offices-grid">
+      <div class="office-card featured-office">
+        <div class="office-tag">总部</div>
+        <h3>上海</h3>
+        <p>黄浦区外滩中心<br/>中山东一路33号</p>
+        <div class="office-info">
+          <span>📞 400-888-8888</span>
+          <span>✉️ hello@fenmo.com</span>
+        </div>
+      </div>
+      <div class="office-card">
+        <h3>北京</h3>
+        <p>朝阳区望京SOHO<br/>T1塔楼 25层</p>
+        <div class="office-info">
+          <span>📞 010-8888-8888</span>
+        </div>
+      </div>
+      <div class="office-card">
+        <h3>成都</h3>
+        <p>高新区天府大道<br/>中国-欧洲中心</p>
+        <div class="office-info">
+          <span>📞 028-8888-8888</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">常见问题</span>
+      <h2>你可能想问的</h2>
+      <div class="divider-line"></div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          如何加入粉墨登场？
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>你可以通过下载粉墨登场App或访问官网进行注册，注册后即可浏览并加入感兴趣的社群。免费用户可加入最多5个社群，专业版用户可无限加入。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          社群审核机制是怎样的？
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>所有社群均经过我们团队的审核，确保社群主题合法合规、群主资质符合要求。部分高级社群还要求新成员通过简单审核后方可加入，以保证社群质量。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          如何申请成为群主？
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>注册并完成实名认证后，你可以申请创建自己的社群。我们提供完整的群主培训体系和运营工具，帮助你打造高质量社群。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          企业版如何购买？
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>企业版服务采用定制报价方式，价格根据企业规模和需求而定。请通过上方表单联系我们，或直接致电 400-888-8888，我们将安排专属商务顾问为你提供方案。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          用户隐私如何保障？
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>我们严格遵守《个人信息保护法》等相关法规，采用银行级加密技术保护用户数据。用户可随时管理自己的隐私设置，我们承诺不向第三方出售用户数据。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner container">
+    <div class="footer-brand">
+      <span class="logo-zh">粉墨登场</span>
+      <p>遇见同频的人</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>导航</h4>
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <a href="services.html">产品服务</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div class="footer-col">
+        <h4>服务</h4>
+        <a href="services.html">兴趣交友群</a>
+        <a href="services.html">职场人脉圈</a>
+        <a href="services.html">同城生活圈</a>
+        <a href="services.html">企业团建</a>
+      </div>
+      <div class="footer-col">
+        <h4>联系</h4>
+        <a href="mailto:hello@fenmo.com">hello@fenmo.com</a>
+        <a href="contact.html">商务合作</a>
+        <a href="contact.html">媒体联系</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 粉墨登场 · All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
